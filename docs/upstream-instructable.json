@@ -1,0 +1,704 @@
+{
+    "favorites": 631,
+    "featureFlag": true,
+    "keywords": [
+        "clock",
+        "arduino",
+        "3dprint"
+    ],
+    "commentingEnabled": true,
+    "urlString": "Kinetic-Digital-Clock-Arduino-3D-Print",
+    "downloadUrl": "https://content.instructables.com/FWH/H5ZL/KRAN0LA4/FWHH5ZLKRAN0LA4.png",
+    "publishDate": "2021-07-17 10:01:01.0",
+    "usesAutodeskSoftware": false,
+    "showUrl": "/Kinetic-Digital-Clock-Arduino-3D-Print/",
+    "title": "Kinetic & Digital Clock (Arduino + 3D Print)",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": ["internal"],
+    "supplies": "<ol>\n <li>Arduino Mega - The brain<\/li>\n <li>Arduino Mega Sensor Shield - The I/O<\/li>\n <li>DS3231 or RTC clock breakout - To keep track of time<\/li>\n <li>30 Servos - To move each segment<\/li>\n <li>3D Printer &amp; Filament<\/li>\n<\/ol>",
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "FA4WLXBKRAN0KWV.png",
+        "modifiedDate": "2021-07-19 09:42:07.0",
+        "width": 1280,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/FWH/H5ZL/KRAN0LA4/FWHH5ZLKRAN0LA4.png",
+        "imageNotes": [],
+        "id": "FWHH5ZLKRAN0LA4",
+        "height": 1066
+    },
+    "maxStepsAllowed": 151,
+    "id": "EHOFAELKRAN0AI8",
+    "editVersion": 234,
+    "views": 79310,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "seamster",
+    "comments": 153,
+    "finalistContestEntries": [{
+        "onlyUS": false,
+        "bannerUrlMedium": "https://content.instructables.com/F86/0JPV/KOYC1GTH/F860JPVKOYC1GTH.jpg",
+        "urlString": "arduino2021",
+        "bannerUrl": "https://content.instructables.com/F86/0JPV/KOYC1GTH/F860JPVKOYC1GTH.jpg",
+        "bannerFileId": "F860JPVKOYC1GTH",
+        "title": "Arduino Contest",
+        "locale": "en_US",
+        "type": "CONTEST",
+        "studentPrizeCount": 0,
+        "prizeCount": 25,
+        "bannerUrlLarge": "https://content.instructables.com/F86/0JPV/KOYC1GTH/F860JPVKOYC1GTH.jpg",
+        "prizeLevel": "Second Prize",
+        "studentOnly": false,
+        "indexTags": ["internal"],
+        "bannerUrlSmall": "https://content.instructables.com/F86/0JPV/KOYC1GTH/F860JPVKOYC1GTH.jpg",
+        "hasAppleProducts": false,
+        "id": "VNPVO2GKOA1JD7W",
+        "state": "closed",
+        "deadline": "2021-07-19 23:59:00",
+        "startDate": "2021-05-24 00:00:00",
+        "resourceType": "InstructablesContest"
+    }],
+    "author": {
+        "website": {"url": "https://alstroemeria.ca"},
+        "downloadUrl": "https://content.instructables.com/FBS/ZXSY/MX5EZHI4/FBSZXSYMX5EZHI4.jpg",
+        "about": "living at the edge of the art.",
+        "id": "MUFW332HJ602RQO",
+        "screenName": "alstroemeria",
+        "isAdmin": false,
+        "followersCount": 331,
+        "recent": [
+            {
+                "urlString": "Digital-Analógico-Arduino-Papercraft",
+                "downloadUrl": "https://content.instructables.com/FWS/8CMT/HTEUFCKI/FWS8CMTHTEUFCKI.jpg",
+                "title": "Reloj digital / analógico - Arduino + arte de papel"
+            },
+            {
+                "urlString": "RC-Paper-Tank-Bring-your-3D-models-to-life",
+                "downloadUrl": "https://content.instructables.com/F2L/GGRH/HL5EMC6C/F2LGGRHHL5EMC6C.jpg",
+                "title": "RC Paper Tank - Bring your 3D models to life"
+            },
+            {
+                "urlString": "DigitalAnalog-Clock-Arduino-PaperCraft",
+                "downloadUrl": "https://content.instructables.com/FI5/PMTF/HJUWSDVR/FI5PMTFHJUWSDVR.jpg",
+                "title": "Digital/Analog Clock - Arduino + PaperCraft"
+            },
+            {
+                "urlString": "3D-Typography-Paper-Channel-Letters",
+                "downloadUrl": "https://content.instructables.com/FQX/293F/HJ5ZTAK2/FQX293FHJ5ZTAK2.jpg",
+                "title": "3D Typography (Paper Channel Letters)"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 112,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.25.09 PM.png",
+                    "modifiedDate": "2021-07-19 09:34:22.0",
+                    "width": 1907,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FCD/KZAQ/KRAN0KMN/FCDKZAQKRAN0KMN.png",
+                    "imageNotes": [],
+                    "id": "FCDKZAQKRAN0KMN",
+                    "height": 1067
+                },
+                {
+                    "image": true,
+                    "embedHtmlCode": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"576\" src=\"https://www.youtube.com/embed/lkjKl4GjinQ?feature=oembed\" width=\"1024\"><\/iframe>",
+                    "downloadUrl": "https://content.instructables.com/F1U/RIWK/KRAN0KHM/F1URIWKKRAN0KHM.jpg",
+                    "imageNotes": [],
+                    "embedAuthor": "Jacky Mok",
+                    "embedType": "VIDEO",
+                    "name": "Kinetic Digital Clock",
+                    "modifiedDate": "2021-07-19 09:33:15.0",
+                    "width": 480,
+                    "mosaic": false,
+                    "id": "F1URIWKKRAN0KHM",
+                    "embedResourceUrl": "https://youtu.be/lkjKl4GjinQ",
+                    "embedHost": "YouTube",
+                    "height": 360
+                }
+            ],
+            "showUrl": "/Kinetic-Digital-Clock-Arduino-3D-Print/",
+            "id": "SZXG8AVKRAN0AI7",
+            "title": "Kinetic & Digital Clock (Arduino + 3D Print)",
+            "body": "<p>This is a seven segment clock where instead of LEDs we have segments moving on the Z-axis of the viewing pane, the difference in depth by these segments will allow the viewer to see the time against the white on white segments. We use an Arduino microcontroller to first process the read the current time and then align the segments out accordingly through a motor controller.<\/p><p>This piece is a continuation of work I did previously out of paper. I bought a 3D printer to make this clock into a reality, as the precision and mechanical nature of this piece needed strong and reliable parts to create a clean finish and movement.<\/p>",
+            "url": "https://www.instructables.com/Kinetic-Digital-Clock-Arduino-3D-Print/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 186,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "screenshot-2021-06-28-at-13135-am.png",
+                    "modifiedDate": "2021-07-19 09:38:45.0",
+                    "width": 1629,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FOS/KNTV/KRAN0L1Y/FOSKNTVKRAN0L1Y.png",
+                    "imageNotes": [],
+                    "id": "FOSKNTVKRAN0L1Y",
+                    "height": 966
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FAY/IHFQ/KRAN0L3C/forge-derivs/650191131/back.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "back.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 09:40:51.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FWE/UQQO/KRAN27ND/FWEUQQOKRAN27ND.png",
+                        "imageNotes": [],
+                        "id": "FWEUQQOKRAN27ND",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "back.stl",
+                    "modifiedDate": "2021-07-19 09:39:51.0",
+                    "downloadUrl": "https://content.instructables.com/FAY/IHFQ/KRAN0L3C/FAYIHFQKRAN0L3C.stl",
+                    "id": "FAYIHFQKRAN0L3C",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FAY/IHFQ/KRAN0L3C/FAYIHFQKRAN0L3C.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FCP/CEPR/KRAN0L3F/forge-derivs/ade7b5ae1/face-1.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "face-1.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 09:40:51.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FV1/TWYO/KRAN0L6G/FV1TWYOKRAN0L6G.png",
+                        "imageNotes": [],
+                        "id": "FV1TWYOKRAN0L6G",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "face-1.stl",
+                    "modifiedDate": "2021-07-19 09:39:52.0",
+                    "downloadUrl": "https://content.instructables.com/FCP/CEPR/KRAN0L3F/FCPCEPRKRAN0L3F.stl",
+                    "id": "FCPCEPRKRAN0L3F",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FCP/CEPR/KRAN0L3F/FCPCEPRKRAN0L3F.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F2Z/B5DG/KRAN0L3G/forge-derivs/942479911/face-2.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "face-2.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 09:40:51.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F1X/MZ0W/KRAN1UFD/F1XMZ0WKRAN1UFD.png",
+                        "imageNotes": [],
+                        "id": "F1XMZ0WKRAN1UFD",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "face-2.stl",
+                    "modifiedDate": "2021-07-19 09:39:52.0",
+                    "downloadUrl": "https://content.instructables.com/F2Z/B5DG/KRAN0L3G/F2ZB5DGKRAN0L3G.stl",
+                    "id": "F2ZB5DGKRAN0L3G",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F2Z/B5DG/KRAN0L3G/F2ZB5DGKRAN0L3G.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FGM/6R19/KRAN0L3H/forge-derivs/ade11f3d1/gear.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "gear.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 09:40:51.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F6Z/8LLB/KRAN27R8/F6Z8LLBKRAN27R8.png",
+                        "imageNotes": [],
+                        "id": "F6Z8LLBKRAN27R8",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "gear.stl",
+                    "modifiedDate": "2021-07-19 09:39:53.0",
+                    "downloadUrl": "https://content.instructables.com/FGM/6R19/KRAN0L3H/FGM6R19KRAN0L3H.stl",
+                    "id": "FGM6R19KRAN0L3H",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FGM/6R19/KRAN0L3H/FGM6R19KRAN0L3H.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F24/FDS3/KRAN0L3I/forge-derivs/bc6fed6a1/segment-1.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "segment-1.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 09:40:51.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FF7/O2XF/KRAN2AHR/FF7O2XFKRAN2AHR.png",
+                        "imageNotes": [],
+                        "id": "FF7O2XFKRAN2AHR",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "segment-1.stl",
+                    "modifiedDate": "2021-07-19 09:39:53.0",
+                    "downloadUrl": "https://content.instructables.com/F24/FDS3/KRAN0L3I/F24FDS3KRAN0L3I.stl",
+                    "id": "F24FDS3KRAN0L3I",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F24/FDS3/KRAN0L3I/F24FDS3KRAN0L3I.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FV7/D2LR/KRAN0L3J/forge-derivs/579ff8d21/segment-2.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "segment-2.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 09:40:52.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F1N/ZUJD/KRAN0L6I/F1NZUJDKRAN0L6I.png",
+                        "imageNotes": [],
+                        "id": "F1NZUJDKRAN0L6I",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "segment-2.stl",
+                    "modifiedDate": "2021-07-19 09:39:54.0",
+                    "downloadUrl": "https://content.instructables.com/FV7/D2LR/KRAN0L3J/FV7D2LRKRAN0L3J.stl",
+                    "id": "FV7D2LRKRAN0L3J",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FV7/D2LR/KRAN0L3J/FV7D2LRKRAN0L3J.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FYX/DQ3U/KRAN0L3Q/forge-derivs/7b607c3d1/segment-3.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "segment-3.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 09:40:51.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FZM/RWFG/KRAN1UFE/FZMRWFGKRAN1UFE.png",
+                        "imageNotes": [],
+                        "id": "FZMRWFGKRAN1UFE",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "segment-3.stl",
+                    "modifiedDate": "2021-07-19 09:39:54.0",
+                    "downloadUrl": "https://content.instructables.com/FYX/DQ3U/KRAN0L3Q/FYXDQ3UKRAN0L3Q.stl",
+                    "id": "FYXDQ3UKRAN0L3Q",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FYX/DQ3U/KRAN0L3Q/FYXDQ3UKRAN0L3Q.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F2Z/FCE8/KRAN0L3R/forge-derivs/c748e2561/servo.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "servo.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-07-19 09:40:51.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F05/XRAN/KRAN09A4/F05XRANKRAN09A4.png",
+                        "imageNotes": [],
+                        "id": "F05XRANKRAN09A4",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "servo.stl",
+                    "modifiedDate": "2021-07-19 09:39:55.0",
+                    "downloadUrl": "https://content.instructables.com/F2Z/FCE8/KRAN0L3R/F2ZFCE8KRAN0L3R.stl",
+                    "id": "F2ZFCE8KRAN0L3R",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F2Z/FCE8/KRAN0L3R/F2ZFCE8KRAN0L3R.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F6H/B7MM/KRYXJXUE/forge-derivs/c60340ff1/back-2.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "back-2.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2021-08-05 18:40:29.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FQF/0S33/KRYXJXA5/FQF0S33KRYXJXA5.png",
+                        "imageNotes": [],
+                        "id": "FQF0S33KRYXJXA5",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "back-2.stl",
+                    "modifiedDate": "2021-08-05 18:37:30.0",
+                    "downloadUrl": "https://content.instructables.com/F6H/B7MM/KRYXJXUE/F6HB7MMKRYXJXUE.stl",
+                    "id": "F6HB7MMKRYXJXUE",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F6H/B7MM/KRYXJXUE/F6HB7MMKRYXJXUE.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/Kinetic-Digital-Clock-Arduino-3D-Print/step1/Print-Your-Parts/",
+            "id": "SNMX7V1KRAN0HBV",
+            "title": "Print Your Parts",
+            "body": "<p>I made this design with sliding and snap fit parts. As this is a large mechanical piece, designing smaller parts made it so that I could iterate quickly on individual components. Each digit is constructed out of 7 segments that are slotted into a panel. The body of the clock holds 4 of these digit panels. The back panel slides into the face plate, where the segments move on along the gear to create linear motion.<\/p><p>The STL's are provided for you to slice and print out with your printer of choice. The orientation of print for each piece was critical to this project. Ensure you orient the STLs in slicer in a way that suits your 3D printer when slicing. In my case I took care to ensure the faces of the clock are pieces that were printed directly on the Steel sheet, as this creates the cleanish finish on the Prusa. Finish is important to the aesthetic of this piece.<\/p><ol> <li>back x 4<\/li> <li>back-2 x 1<\/li> <li>face-1 x 1<\/li> <li>face-2 x 2<\/li> <li>gear x 30<\/li> <li>segment-1 x 16<\/li> <li>segment-2 x 12<\/li> <li>segment-3 x 2<\/li><\/ol>",
+            "url": "https://www.instructables.com/Kinetic-Digital-Clock-Arduino-3D-Print/step1/Print-Your-Parts/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 73,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.41.01 PM.png",
+                    "modifiedDate": "2021-07-19 08:54:48.0",
+                    "width": 1269,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FL8/T2K9/KRAN0FXE/FL8T2K9KRAN0FXE.png",
+                    "imageNotes": [],
+                    "id": "FL8T2K9KRAN0FXE",
+                    "height": 712
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.41.25 PM.png",
+                    "modifiedDate": "2021-07-19 08:52:44.0",
+                    "width": 1270,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F7Z/5RDM/KRAN0FDL/F7Z5RDMKRAN0FDL.png",
+                    "imageNotes": [],
+                    "id": "F7Z5RDMKRAN0FDL",
+                    "height": 708
+                }
+            ],
+            "showUrl": "/Kinetic-Digital-Clock-Arduino-3D-Print/step2/Attach-Servo-to-Bracket/",
+            "id": "SW8V0N0KRAN0FMY",
+            "title": "Attach Servo to Bracket",
+            "body": "<p>Take a screwdriver and attach the servo to bracket. The screws should come bundled with your servos. The placement of the servo is from the bottom of the mount as pictured. You will need to repeat this step for all 30 of servos.<\/p><p>When you're done attaching it to the bracket, snip the servo head, and attach it to the gear. You may optionally want to glue this to keep things in place.<\/p>",
+            "url": "https://www.instructables.com/Kinetic-Digital-Clock-Arduino-3D-Print/step2/Attach-Servo-to-Bracket/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 49,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.42.21 PM.png",
+                    "modifiedDate": "2021-07-19 08:52:48.0",
+                    "width": 1267,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F79/M178/KRAN0FET/F79M178KRAN0FET.png",
+                    "imageNotes": [],
+                    "id": "F79M178KRAN0FET",
+                    "height": 704
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.43.21 PM.png",
+                    "modifiedDate": "2021-07-19 08:54:44.0",
+                    "width": 1272,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FPK/2FR5/KRAN0FXA/FPK2FR5KRAN0FXA.png",
+                    "imageNotes": [],
+                    "id": "FPK2FR5KRAN0FXA",
+                    "height": 710
+                }
+            ],
+            "showUrl": "/Kinetic-Digital-Clock-Arduino-3D-Print/step3/Attach-Servo-Brackets-to-the-Back-Panel/",
+            "id": "SDWB6D9KRAN0BK7",
+            "title": "Attach Servo Brackets to the Back Panel ",
+            "body": "<p>Each panel is a a seven segment display, attach 7 servo &amp; brackets to each panel. They are fitted with snap fit brackets. If you're doing some debugging and need to remove the bracket, take a pair of pliers to clamp the snap fit mechanism to release the bracket.<\/p>",
+            "url": "https://www.instructables.com/Kinetic-Digital-Clock-Arduino-3D-Print/step3/Attach-Servo-Brackets-to-the-Back-Panel/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 40,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.44.11 PM.png",
+                    "modifiedDate": "2021-07-19 08:52:35.0",
+                    "width": 1265,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F5B/OSWM/KRAN0FCL/F5BOSWMKRAN0FCL.png",
+                    "imageNotes": [],
+                    "id": "F5BOSWMKRAN0FCL",
+                    "height": 704
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.45.14 PM.png",
+                    "modifiedDate": "2021-07-19 08:52:24.0",
+                    "width": 1269,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTO/D6D2/KRAN0FB1/FTOD6D2KRAN0FB1.png",
+                    "imageNotes": [],
+                    "id": "FTOD6D2KRAN0FB1",
+                    "height": 708
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.45.49 PM.png",
+                    "modifiedDate": "2021-07-19 08:52:50.0",
+                    "width": 1268,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKC/QRZN/KRAN0FEY/FKCQRZNKRAN0FEY.png",
+                    "imageNotes": [],
+                    "id": "FKCQRZNKRAN0FEY",
+                    "height": 701
+                }
+            ],
+            "showUrl": "/Kinetic-Digital-Clock-Arduino-3D-Print/step4/Add-Panel-to-Main-Body/",
+            "id": "SLVP9TCKRAN0GOY",
+            "title": "Add Panel to Main Body",
+            "body": "<p>Slide the segment panels into the back of the body of the clock. There are four digit panels and one panel for the colon. The body includes alignment flags, that will hold the pieces in alignment for ease of assembly.<\/p>",
+            "url": "https://www.instructables.com/Kinetic-Digital-Clock-Arduino-3D-Print/step4/Add-Panel-to-Main-Body/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 79,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "download.png",
+                    "modifiedDate": "2021-07-19 09:56:35.0",
+                    "width": 225,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTI/QT9F/KRAN0N0R/FTIQT9FKRAN0N0R.png",
+                    "imageNotes": [],
+                    "id": "FTIQT9FKRAN0N0R",
+                    "height": 225
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.48.26 PM.png",
+                    "modifiedDate": "2021-07-19 08:52:40.0",
+                    "width": 1272,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FPW/H65Z/KRAN0FCO/FPWH65ZKRAN0FCO.png",
+                    "imageNotes": [],
+                    "id": "FPWH65ZKRAN0FCO",
+                    "height": 711
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.48.49 PM.png",
+                    "modifiedDate": "2021-07-19 08:52:21.0",
+                    "width": 1272,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTI/198X/KRAN0FB0/FTI198XKRAN0FB0.png",
+                    "imageNotes": [],
+                    "id": "FTI198XKRAN0FB0",
+                    "height": 710
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.49.27 PM.png",
+                    "modifiedDate": "2021-07-19 08:54:32.0",
+                    "width": 1268,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FYZ/NC7Q/KRAN0FUY/FYZNC7QKRAN0FUY.png",
+                    "imageNotes": [],
+                    "id": "FYZNC7QKRAN0FUY",
+                    "height": 705
+                }
+            ],
+            "showUrl": "/Kinetic-Digital-Clock-Arduino-3D-Print/step5/Connect-Servos-to-Microcontroller/",
+            "id": "S6UBFWBKRAN0GSF",
+            "title": "Connect Servos to Microcontroller ",
+            "body": "<p>Attach servos to microcontroller. Each segment of a digit is ordered from A to G. We will map these as 1 to 7 for connecting to our microcontroller. Simply attach the servos in order, starting from the following pins.<\/p><ol> <li>The first digit will be at pin 2.<\/li> <li>The second digit starts at pin 9.<\/li> <li>The third digit starts at pin 22.<\/li> <li>The fourth digit starts at pin 29.<\/li><\/ol><p>You can refer to the source-code section for the final pin-out.<\/p>",
+            "url": "https://www.instructables.com/Kinetic-Digital-Clock-Arduino-3D-Print/step5/Connect-Servos-to-Microcontroller/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 68,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.46.25 PM.png",
+                    "modifiedDate": "2021-07-19 08:54:53.0",
+                    "width": 1266,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FHG/0PBK/KRAN0FXG/FHG0PBKKRAN0FXG.png",
+                    "imageNotes": [],
+                    "id": "FHG0PBKKRAN0FXG",
+                    "height": 705
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.46.45 PM.png",
+                    "modifiedDate": "2021-07-19 08:52:52.0",
+                    "width": 1269,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FJ8/GOKK/KRAN0FEZ/FJ8GOKKKRAN0FEZ.png",
+                    "imageNotes": [],
+                    "id": "FJ8GOKKKRAN0FEZ",
+                    "height": 707
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.47.08 PM.png",
+                    "modifiedDate": "2021-07-19 08:55:10.0",
+                    "width": 1271,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FUK/V775/KRAN0FYO/FUKV775KRAN0FYO.png",
+                    "imageNotes": [],
+                    "id": "FUKV775KRAN0FYO",
+                    "height": 710
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.50.08 PM.png",
+                    "modifiedDate": "2021-07-19 08:52:26.0",
+                    "width": 1266,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FZR/T01M/KRAN0FB2/FZRT01MKRAN0FB2.png",
+                    "imageNotes": [],
+                    "id": "FZRT01MKRAN0FB2",
+                    "height": 707
+                }
+            ],
+            "showUrl": "/Kinetic-Digital-Clock-Arduino-3D-Print/step6/Insert-Segments-Into-the-Display/",
+            "id": "SDPGXK9KRAN0H1V",
+            "title": "Insert Segments Into the Display",
+            "body": "<p>These hobby servos actually only have 180 degrees of motion. In order to calibrate and align the mechanisms, prep all the servos by moving them to the end of their motion (180 degree).<\/p><p>Slide the segment from the front of the display into each individual socket, you will feel the servos accept the segment there should be some light resistance and smooth actuation of the part as inserting.<\/p>",
+            "url": "https://www.instructables.com/Kinetic-Digital-Clock-Arduino-3D-Print/step6/Insert-Segments-Into-the-Display/"
+        },
+        {
+            "stepIndex": 7,
+            "wordCount": 693,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.50.24 PM.png",
+                    "modifiedDate": "2021-07-19 08:54:35.0",
+                    "width": 1268,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F60/OMZ7/KRAN0FV1/F60OMZ7KRAN0FV1.png",
+                    "imageNotes": [],
+                    "id": "F60OMZ7KRAN0FV1",
+                    "height": 710
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.51.06 PM.png",
+                    "modifiedDate": "2021-07-19 08:52:31.0",
+                    "width": 1269,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FM3/NRCR/KRAN0FBA/FM3NRCRKRAN0FBA.png",
+                    "imageNotes": [],
+                    "id": "FM3NRCRKRAN0FBA",
+                    "height": 705
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Screenshot 2021-07-19 at 11.51.51 PM.png",
+                    "modifiedDate": "2021-07-19 08:52:46.0",
+                    "width": 1267,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F4U/N037/KRAN0FDM/F4UN037KRAN0FDM.png",
+                    "imageNotes": [],
+                    "id": "F4UN037KRAN0FDM",
+                    "height": 703
+                }
+            ],
+            "showUrl": "/Kinetic-Digital-Clock-Arduino-3D-Print/step7/Programming/",
+            "id": "SCO74BNKRAN0HAP",
+            "title": "Programming ",
+            "body": "<p>Our code is run in a loop, it checks the current time and moves the destination of each segment to the desired location. Using the loop as a ticker it makes small increments on the angle of the servo creating a smooth push and pull motion on the segment.<\/p><p>Since the servos used in this project are cheap and not the most accurate we use the segment intervals map, to store the internal offset of each servo. This is how we ensure that when we push or pull the servos they are all aligned. This is critical to the aesthetic of the display.<\/p><pre>String input;#include &lt;Servo.h&gt;#include &lt;DS3231.h&gt;DS3231  rtc(SDA, SCL);const int DIGIT_TO_SEGMENT_MAPPING[10][7] = {  { 1, 1, 1, 1, 1, 1, 0 }, // 0  { 0, 1, 1, 0, 0, 0, 0 }, // 1  { 1, 1, 0, 1, 1, 0, 1 }, // 2  { 1, 1, 1, 1, 0, 0, 1 }, // 3  { 0, 1, 1, 0, 0, 1, 1 }, // 4  { 1, 0, 1, 1, 0, 1, 1 }, // 5  { 1, 0, 1, 1, 1, 1, 1 }, // 6  { 1, 1, 1, 0, 0, 0, 0 }, // 7  { 1, 1, 1, 1, 1, 1, 1 }, // 8  { 1, 1, 1, 1, 0, 1, 1 }  // 9};const int SEGMENT_INTERVALS[4][7][2] = {  {    {141, 54},    {155, 69},    {150, 73},    {151, 70},    {159, 75},    {159, 75},    {125, 40}  },  {    {164, 76},    {155, 76},    {138, 61},    {180, 87},    {151, 63},    {145, 57},    {165, 78}  },  {    {157, 73},    {156, 70},    {165, 85},    {137, 52},    {133, 50},    {133, 50},    {168, 73}  },  {    {131, 52},    {147, 61},    {131, 51},    {158, 69},    {155, 73},    {116, 28},    {137, 60}  }};const int COLON_INTERVAL[2][2] = {  {141, 62},  {137, 30},};const int DIGIT_STARTING_SEGMENT_INDEX[4] = {2, 9, 22, 29};const int COLON_STARTING_INDEX = 16;const int START_POS = 0;const int COLON = 2;const int DIGITS = 4;const int SEGMENTS_PER_DIGIT = 7;const int STEP_MS = 20;const int COUNT_MS = 2000;const int NUM_SERVOS = DIGITS * SEGMENTS_PER_DIGIT;int servoTargetDestination[DIGITS][NUM_SERVOS];int servoTargetDestinationColon[COLON];int count = 1200;int timeMS = 0;Servo servos[DIGITS][SEGMENTS_PER_DIGIT];Servo colonServos[COLON];void setup() {  rtc.begin();  for (int i = 0; i &lt; DIGITS; i++) {    for (int j = 0; j &lt; SEGMENTS_PER_DIGIT; j++) {      int offset = DIGIT_STARTING_SEGMENT_INDEX[i];      servoTargetDestination[i][j] = SEGMENT_INTERVALS[i][j][START_POS];      servos[i][j].attach(j + offset);      servos[i][j].write(servoTargetDestination[i][j]);    }  }  delay(500);  for (int i = 0; i &lt; DIGITS; i++) {    for (int j = 0; j &lt; SEGMENTS_PER_DIGIT; j++) {      servos[i][j].detach();    }  }  for (int i = 0; i &lt; COLON; i++) {    colonServos[i].attach(i + COLON_STARTING_INDEX);    colonServos[i].write(COLON_INTERVAL[i][START_POS]);  }  delay(500);  for (int i = 0; i &lt; COLON; i++) {    colonServos[i].detach();  }  for (int i = 0; i &lt; COLON; i++) {    colonServos[i].attach(i + COLON_STARTING_INDEX);    colonServos[i].write(COLON_INTERVAL[i][1]);  }  delay(500);  for (int i = 0; i &lt; COLON; i++) {    colonServos[i].detach();  }}void loop() {    // Retrieve and cleanup RTC string. \"12:45\" -&gt; \"1245\"    String timeStr = rtc.getTimeStr();    String timeString = timeStr.substring(0, 2) + timeStr.substring(3, 5);    for (int activeDigit = 0; activeDigit &lt; 4; activeDigit++) {            // Step 1: Set servoTargetDestination      String stringCount = String(count); // Swap to timeString to use the clock.      for (int i = 0; i &lt; SEGMENTS_PER_DIGIT; i++)      {        int displayNumber = stringCount.charAt(timeString.length() - 1 - activeDigit) - '0';        int placement = (activeDigit == 3 &amp;&amp; displayNumber == 0) ? 0 : DIGIT_TO_SEGMENT_MAPPING[displayNumber][i];        servoTargetDestination[activeDigit][i] =  SEGMENT_INTERVALS[activeDigit][i][placement];      }      // Step 2: Increment Segments      for (int i = 0; i &lt; SEGMENTS_PER_DIGIT; i++)      {        Servo servo = servos[activeDigit][i];        int pos = servo.read();        int dest = servoTargetDestination[activeDigit][i];        if (pos != dest) {          if (pos &lt; dest) {            pos++;          } else {            pos--;          }          if (!servo.attached()) {            int offset = DIGIT_STARTING_SEGMENT_INDEX[activeDigit];            servo.attach(i + offset);          }          servo.write(pos);        }      }    }      // Step 3: Wait    delay(STEP_MS);    timeMS = timeMS + STEP_MS;      // Step 4A: Countdown    if (timeMS &gt;= COUNT_MS) {      timeMS = 0;      count = count + 1;    }      // Step 5: Detach anything that is at its destination    for (int i = 0; i &lt; DIGITS; i++) {      for (int j = 0; j &lt; NUM_SERVOS; j++) {        Servo servo = servos[i][j];        int pos = servo.read();        int destination = servoTargetDestination[i][j];        if (pos == destination &amp;&amp; servo.attached()) {          servos[i][j].detach();        }      }    }}&lt;br&gt;<\/pre>",
+            "url": "https://www.instructables.com/Kinetic-Digital-Clock-Arduino-3D-Print/step7/Programming/"
+        },
+        {
+            "stepIndex": 8,
+            "wordCount": 755,
+            "files": [],
+            "showUrl": "/Kinetic-Digital-Clock-Arduino-3D-Print/step8/Calibration-Setup/",
+            "id": "SRM7IFUKRAN0O06",
+            "title": "Calibration & Setup",
+            "body": "<p>The previous step will actually require additional calibration because the servos that I have will have completely different parameters as yours. The following code is what I used to calibrate and find the intervals needed for each servo<\/p><pre>/*  Controlling a servo position using a potentiometer (variable resistor)  by Michal Rinott &lt;<a href=\"http://people.interaction-ivrea.it/m.rinott\" rel=\"nofollow noopener noreferrer\"> http://www.arduino.cc/en/Tutorial/Knob<\/a>&gt;  modified on 8 Nov 2013  by Scott Fitzgerald  <a href=\"http://www.arduino.cc/en/Tutorial/Knob\" rel=\"nofollow noopener noreferrer\"> http://www.arduino.cc/en/Tutorial/Knob<\/a>*/#include &lt;Servo.h&gt;Servo myservo;  // create servo object to control a servoint potpin = 0;  // analog pin used to connect the potentiometerint val;    // variable to read the value from the analog pinconst int SEGMENT_INTERVALS[4][7][2] = {  {    {146, 57},    {147, 62},    {138, 51},    {160, 88},    {135, 64},    {149, 70},    {139, 58}  },  {    {131, 45},    {150, 53},    {138, 52},    {146, 61},    {151, 70},    {140, 57},    {137, 48}  },  {    {157, 73},    {156, 70},    {135, 50},    {137, 52},    {133, 50},    {133, 50},    {168, 73}  },  {    {131, 52},    {147, 61},    {131, 51},    {128, 43},    {125, 41},    {104, 24},    {137, 60}  }};const int COLON_INTERVAL[2][2] = {  {127, 45},  {156, 81},};const int DIGIT_STARTING_SEGMENT_INDEX[4] = {2, 9, 22, 29};const int COLON_STARTING_INDEX = 16;const int SEGMENTS_PER_DIGIT = 7;const int DIGITS = 4;const int START_POS = 1;const int COLON = 2;int segment = 12;void setup() {  Servo servos[DIGITS][SEGMENTS_PER_DIGIT];  Servo colonServos[COLON];  for (int i = 0; i &lt; DIGITS; i++) {    for (int j = 0; j &lt; SEGMENTS_PER_DIGIT; j++) {      int offset = DIGIT_STARTING_SEGMENT_INDEX[i];      servos[i][j].attach(j + offset);      servos[i][j].write(SEGMENT_INTERVALS[i][j][START_POS]);    }      delay(1000);    for (int j = 0; j &lt; SEGMENTS_PER_DIGIT; j++) {      servos[i][j].detach();    }  }  for (int i = 0; i &lt; COLON; i++) {    colonServos[i].attach(i + COLON_STARTING_INDEX);    colonServos[i].write(COLON_INTERVAL[i][START_POS]);  }  delay(1000);  for (int i = 0; i &lt; COLON; i++) {    colonServos[i].detach();  }  myservo.attach(segment);  // attaches the servo on pin 9 to the servo object  Serial.begin(9600); // open the serial port at 9600 bps:}int inputParse(String input) {  // Clean number  int angle = input.toInt();  if (angle &gt; 180 || angle &lt; 0) {    angle = 0;  }  return angle;}void loop() {  if (Serial.available()) {    segment = inputParse(Serial.readString());    Serial.print(\"Attaching: \" );    Serial.println(segment);    myservo.detach();    myservo.attach(segment);  }  if (myservo.attached()) {    val = analogRead(potpin);            // reads the value of the potentiometer (value between 0 and 1023)    val = map(val, 0, 1023, 0, 180);     // scale it to use it with the servo (value between 0 and 180)    myservo.write(val);                  // sets the servo position according to the scaled value    Serial.print(\"Seg: \" );    Serial.print(segment);    Serial.print(\" Pot: \" );    Serial.println(val);    delay(15);                           // waits for the servo to get there  }}<br><\/pre><p>In addition, we also need to set the time of our RTC! Here is the following code used to do that.<\/p><pre>// DS3231_Serial_Easy// Copyright (C)2015 Rinky-Dink Electronics, Henning Karlsen. All right reserved// web: http://www.RinkyDinkElectronics.com///// A quick demo of how to use my DS3231-library to // quickly send time and date information over a serial link//// To use the hardware I2C (TWI) interface of the Arduino you must connect// the pins as follows://// Arduino Uno/2009:// ----------------------// DS3231:  SDA pin   -&gt; Arduino Analog 4 or the dedicated SDA pin//          SCL pin   -&gt; Arduino Analog 5 or the dedicated SCL pin//// Arduino Leonardo:// ----------------------// DS3231:  SDA pin   -&gt; Arduino Digital 2 or the dedicated SDA pin//          SCL pin   -&gt; Arduino Digital 3 or the dedicated SCL pin//// Arduino Mega:// ----------------------// DS3231:  SDA pin   -&gt; Arduino Digital 20 (SDA) or the dedicated SDA pin//          SCL pin   -&gt; Arduino Digital 21 (SCL) or the dedicated SCL pin//// Arduino Due:// ----------------------// DS3231:  SDA pin   -&gt; Arduino Digital 20 (SDA) or the dedicated SDA1 (Digital 70) pin//          SCL pin   -&gt; Arduino Digital 21 (SCL) or the dedicated SCL1 (Digital 71) pin//// The internal pull-up resistors will be activated when using the // hardware I2C interfaces.//// You can connect the DS3231 to any available pin but if you use any// other than what is described above the library will fall back to// a software-based, TWI-like protocol which will require exclusive access // to the pins used, and you will also have to use appropriate, external// pull-up resistors on the data and clock signals.//#include &lt;DS3231.h&gt;// Init the DS3231 using the hardware interfaceDS3231  rtc(SDA, SCL);void setup(){  // Setup Serial connection  Serial.begin(115200);  // Uncomment the next line if you are using an Arduino Leonardo  //while (!Serial) {}    // Initialize the rtc object  rtc.begin();    // The following lines can be uncommented to set the date and time  //  rtc.setDOW(FRIDAY);     // Set Day-of-Week to SUNDAY  rtc.setTime(23, 05, 0);     // Set the time to 12:00:00 (24hr format)  rtc.setDate(7, 19, 2021);   // Set the date to January 1st, 2014}void loop(){  // Send time  Serial.println(rtc.getTimeStr());    // Wait one second before repeating :)  delay (1000);}<br><\/pre>",
+            "url": "https://www.instructables.com/Kinetic-Digital-Clock-Arduino-3D-Print/step8/Calibration-Setup/"
+        }
+    ],
+    "classifications": [{
+        "channels": [{
+            "name": "clocks",
+            "title": "Clocks",
+            "type": "channel"
+        }],
+        "name": "circuits",
+        "title": "Circuits",
+        "type": "category"
+    }],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/EHOFAELKRAN0AI8",
+    "modifiedDate": "2024-01-26 13:15:36.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": false,
+    "files": [{
+        "image": false,
+        "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FW9/IPUC/KRYXJXND/forge-derivs/9c2b39a11/colon-back.svf\"><\/iframe>",
+        "embedCoverImage": {
+            "image": true,
+            "embedType": "NONE",
+            "name": "colon-back.svf.png01_thumb_200x200.png",
+            "modifiedDate": "2021-08-05 18:40:30.0",
+            "width": 200,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FTZ/7ANI/KRYXJXA6/FTZ7ANIKRYXJXA6.png",
+            "imageNotes": [],
+            "id": "FTZ7ANIKRYXJXA6",
+            "height": 200
+        },
+        "embedType": "RICH",
+        "name": "colon-back.stl",
+        "modifiedDate": "2021-08-05 18:34:57.0",
+        "downloadUrl": "https://content.instructables.com/FW9/IPUC/KRYXJXND/FW9IPUCKRYXJXND.stl",
+        "id": "FW9IPUCKRYXJXND",
+        "embedResourceUrl": "https://content.instructables.com/ORIG/FW9/IPUC/KRYXJXND/FW9IPUCKRYXJXND.stl",
+        "embedHost": "instructables.com"
+    }],
+    "suppliesFiles": [],
+    "status": "PUBLISHED",
+    "featuredDate": "2021-07-20 07:05:33.0"
+}

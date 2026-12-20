@@ -1,0 +1,5 @@
+Instructables licence field: Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Article: https://www.instructables.com/Kinetic-Digital-Clock-Arduino-3D-Print/ by alstroemeria (Jacky Mok).
+Covers the article text, the attached files, the inline code (steps 7 and 8) and the author photos.
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+Library (not mirrored): Rinky-Dink Electronics DS3231, CC BY-NC-SA 3.0 - http://www.rinkydinkelectronics.com/library.php?id=73
