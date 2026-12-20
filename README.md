@@ -167,6 +167,8 @@ not match yours.
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-kinetic-servo-digital-clock/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=kinetic-servo-digital-clock)
 - [Bill of Material (PDF)](docs/Kinetic%20Seven-Segment%20Servo%20Clock%20with%20Arduino%20Mega%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Kinetic%20Seven-Segment%20Servo%20Clock%20with%20Arduino%20Mega%20-%20Build%20Guide.pdf)
 
